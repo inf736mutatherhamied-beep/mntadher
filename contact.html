@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Men's Barber Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Contact Us</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="container section">
+        <h2>Get in Touch</h2>
+
+        <div class="contact-info">
+            <p><strong>Address:</strong> Add the real shop address</p>
+            <p><strong>Phone:</strong> Add the real shop phone number</p>
+        </div>
+
+        <form id="contactForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit" class="button">Send Message</button>
+
+            <p id="formMessage" role="status"></p>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Men's Barber Shop</p>
+</footer>
+
+</body>
+</html>
